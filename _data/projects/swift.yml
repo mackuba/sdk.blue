@@ -58,3 +58,4 @@ repos:
 
   - url: https://tangled.org/nnabeyang.tngl.sh/atproto-oauth-tmb
     tags: ['oauth']
+    license: 'MIT'
