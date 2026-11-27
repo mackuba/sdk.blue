@@ -1,6 +1,8 @@
 name: Elixir
 repos:
-  - url: https://tangled.org/did:web:comet.sh/atex
+  - urls:
+    - https://tangled.org/did:web:comet.sh/atex
+    - https://github.com/cometsh/atex
     tags: ['xrpc client', 'identity', 'lexicons', 'oauth', 'server', 'crypto']
 
   - url: https://tangled.org/did:plc:bvraa6gajy4tfr3eh2sisdkr/latch
@@ -11,3 +13,18 @@ repos:
 
   - url: https://github.com/tobbbles/exosphere
     tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'lexicons', 'parsing', 'crypto']
+
+  - urls:
+    - https://tangled.org/comet.sh/drinkup
+    - https://github.com/cometsh/drinkup
+    tags: ['firehose', 'jetstream']
+
+  - urls:
+    - https://tangled.org/comet.sh/elixir-mst
+    - https://github.com/cometsh/elixir-mst
+    tags: ['parsing']
+
+  - urls:
+    - https://tangled.org/comet.sh/elixir-dasl
+    - https://github.com/cometsh/elixir-dasl
+    tags: ['parsing']
