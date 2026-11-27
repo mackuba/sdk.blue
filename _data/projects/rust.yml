@@ -56,10 +56,6 @@ repos:
     license: "MIT / Apache"
     tags: ['parsing']
 
-  - url: https://tangled.org/did:plc:tgudj2fjm77pzkuawquqhsxm/smokesignal
-    description: "A decentralized event and RSVP management application built for the AT Protocol ecosystem"
-    tags: ['atproto app']
-
   - url: https://tangled.org/did:plc:tgudj2fjm77pzkuawquqhsxm/quickdid
     description: "A high-performance AT Protocol identity resolution service written in Rust"
     license: MIT
