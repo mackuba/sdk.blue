@@ -1,13 +1,13 @@
 name: Elixir
 repos:
   - url: https://tangled.org/did:web:comet.sh/atex
-    tags: ['xrpc client', 'identity', 'lexicons', 'oauth']
+    tags: ['xrpc client', 'identity', 'lexicons', 'oauth', 'server', 'crypto']
 
   - url: https://tangled.org/did:plc:bvraa6gajy4tfr3eh2sisdkr/latch
     tags: ['xrpc client', 'oauth']
 
   - url: https://tangled.org/did:plc:bvraa6gajy4tfr3eh2sisdkr/kite
-    tags: ['firehose']
+    tags: ['jetstream']
 
   - url: https://github.com/tobbbles/exosphere
     tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'lexicons', 'parsing', 'crypto']

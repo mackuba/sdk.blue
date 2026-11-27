@@ -4,7 +4,7 @@ repos:
     tags: ['xrpc client']
 
   - url: https://github.com/MarshalX/atproto
-    tags: ['xrpc client', 'identity', 'firehose', 'parsing', 'server', 'crypto']
+    tags: ['xrpc client', 'identity', 'firehose', 'jetstream', 'oauth', 'parsing', 'crypto', 'lexicons']
 
   - url: https://github.com/MarshalX/bluesky-feed-generator
     tags: ['feeds', 'example']
@@ -22,13 +22,13 @@ repos:
     tags: ['pds']
 
   - url: https://github.com/snarfed/lexrpc
-    tags: ['xrpc client', 'server']
+    tags: ['xrpc client', 'server', 'firehose', 'lexicons']
 
   - url: https://github.com/snarfed/arroba
-    tags: ['pds']
+    tags: ['pds', 'identity', 'crypto']
 
   - url: https://github.com/graze-social/jetstream-turbo
-    tags: ['firehose', 'relay']
+    tags: ['jetstream', 'firehose', 'relay']
 
   - url: https://github.com/tfederman/pysky
     tags: ['xrpc client']

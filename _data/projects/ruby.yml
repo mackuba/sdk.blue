@@ -18,7 +18,7 @@ repos:
   - urls:
     - https://tangled.org/did:plc:oio4hkxaop4ao4wz2pp3f4cr/skyfall
     - https://github.com/mackuba/skyfall
-    tags: ['firehose']
+    tags: ['firehose', 'jetstream']
 
   - urls:
     - https://tangled.org/did:plc:oio4hkxaop4ao4wz2pp3f4cr/oxygene
@@ -34,7 +34,7 @@ repos:
   - urls:
     - https://tangled.org/did:plc:oio4hkxaop4ao4wz2pp3f4cr/authproto
     - https://github.com/mackuba/authproto
-    tags: ['oauth']
+    tags: ['xrpc client', 'oauth', 'crypto']
 
   - url: https://tangled.org/did:plc:oio4hkxaop4ao4wz2pp3f4cr/tapfall
     tags: ['firehose']

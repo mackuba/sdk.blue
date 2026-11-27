@@ -1,7 +1,7 @@
 name: "Kotlin"
 repos:
   - url: https://github.com/uakihir0/kbsky
-    tags: ['xrpc client', 'jetstream', 'oauth', 'identity']
+    tags: ['xrpc client', 'jetstream', 'firehose', 'oauth', 'identity']
 
   - url: https://github.com/christiandeange/ozone
-    tags: ['xrpc client', 'jetstream', 'oauth']
+    tags: ['xrpc client', 'jetstream', 'oauth', 'lexicons']

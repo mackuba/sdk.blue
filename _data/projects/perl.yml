@@ -2,9 +2,9 @@ name: Perl
 repos:
   - url: https://github.com/sanko/At.pm
     license: "Artistic"
-    tags: ['xrpc client', 'firehose', 'identity', 'oauth']
+    tags: ['xrpc client', 'firehose', 'identity', 'oauth', 'lexicons']
 
   - url: https://github.com/sanko/Bluesky.pm
     description: "Bluesky Client Library in Perl"
     license: "Artistic"
-    tags: ['xrpc client']
+    tags: ['xrpc client', 'firehose', 'oauth']

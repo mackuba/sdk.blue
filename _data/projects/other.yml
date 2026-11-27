@@ -6,14 +6,14 @@ repos:
     tags: ['xrpc client']
 
   - url: https://github.com/feenkcom/gt4atproto
-    tags: ['xrpc client']
+    tags: ['xrpc client', 'lexicons']
 
   - url: https://github.com/atproto-clj/atproto-clj
     description: "ATProto Clojure SDK"
-    tags: ['xrpc client', 'firehose', 'identity']
+    tags: ['xrpc client', 'jetstream', 'identity', 'oauth', 'lexicons', 'server']
 
   - url: https://github.com/Arrow7000/atproto-fsharp
-    tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'server', 'feeds', 'lexicons', 'crypto', 'moderation']
+    tags: ['xrpc client', 'identity', 'firehose', 'jetstream', 'oauth', 'server', 'pds', 'feeds', 'lexicons', 'crypto', 'parsing', 'moderation']
 
   - url: https://github.com/JBGruber/atrrr
     tags: ['xrpc client']

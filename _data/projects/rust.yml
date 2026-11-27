@@ -4,22 +4,23 @@ repos:
     tags: ['feeds']
 
   - url: https://github.com/blacksky-algorithms/rsky
-    tags: ['pds', 'relay', 'bluesky appview', 'feeds', 'firehose', 'identity', 'crypto', 'parsing', 'moderation']
+    tags: ['pds', 'relay', 'bluesky appview', 'indexer', 'feeds', 'firehose', 'jetstream', 'identity', 'oauth', 'crypto', 'parsing', 'moderation', 'spaces']
 
   - url: https://github.com/skyfeed-dev/query-engine
+    tags: ['feeds']
 
   - url: https://github.com/atrium-rs/atrium
-    tags: ['xrpc client', 'lexicons']
+    tags: ['xrpc client', 'identity', 'oauth', 'parsing', 'lexicons', 'crypto']
 
   - url: https://github.com/videah/jetstream-oxide
-    tags: ['firehose']
+    tags: ['jetstream']
 
   - url: https://github.com/graze-social/aip
     tags: ['oauth']
 
   - url: https://tangled.org/did:plc:cbkjy5n7bk3ax2wplmtjofq2/atproto-crates
     description: "A comprehensive collection of Rust components for creating AT Protocol applications"
-    tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'server', 'parsing', 'crypto', 'lexicons']
+    tags: ['xrpc client', 'identity', 'firehose', 'jetstream', 'oauth', 'server', 'pds', 'parsing', 'crypto', 'lexicons', 'spaces']
 
   - urls:
     - https://tangled.org/did:plc:yfvwmnlztr4dwkb7hwz55r2g/jacquard
@@ -66,12 +67,12 @@ repos:
 
   - url: https://tangled.org/did:plc:tgudj2fjm77pzkuawquqhsxm/atproto-plc
     license: "MIT / Apache"
-    tags: ['identity']
+    tags: ['identity', 'crypto']
 
   - url: https://github.com/teal-fm/cadet
     name: "rocketman"
     description: "A modular(ish) jetstream consumer. Backed by Tungstenite."
-    tags: ['firehose']
+    tags: ['jetstream']
 
   - url: https://tangled.org/did:web:tranquil.tranquil.farm/tranquil-pds
     license: "AGPL-3.0"

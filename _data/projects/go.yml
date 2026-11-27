@@ -2,13 +2,13 @@ name: Go
 repos:
   - url: https://github.com/bluesky-social/indigo
     license: "MIT / Apache"
-    tags: ['xrpc client', 'identity', 'firehose', 'crypto', 'relay', 'indexer', 'parsing', 'moderation']
+    tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'crypto', 'relay', 'indexer', 'parsing', 'lexicons', 'moderation', 'app tooling']
 
   - url: https://github.com/bluesky-social/jetstream
-    tags: ['firehose', 'relay']
+    tags: ['jetstream', 'firehose', 'relay']
 
   - url: https://github.com/bluesky-social/jetstream-legacy
-    tags: ['firehose', 'relay']
+    tags: ['jetstream', 'firehose', 'relay']
 
   - url: https://github.com/CharlesDardaman/blueskyfirehose
     tags: ['firehose']
@@ -20,10 +20,10 @@ repos:
     tags: ['feeds', 'example']
 
   - url: https://github.com/jazware/bsky-experiments
-    tags: ['firehose', 'feeds', 'indexer', 'bots', 'plc mirror', 'example']
+    tags: ['jetstream', 'feeds', 'indexer', 'plc mirror', 'example']
 
   - url: https://github.com/jazware/atproto.tools
-    tags: ['firehose']
+    tags: ['indexer']
 
   - url: https://github.com/whtwnd/whitewind-blog
     description: The AT Protocol blogging platform

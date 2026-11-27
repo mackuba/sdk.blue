@@ -1,7 +1,7 @@
 name: "C/C++"
 repos:
   - url: https://github.com/mfnboer/atproto
-    tags: ['xrpc client', 'identity']
+    tags: ['xrpc client', 'identity', 'oauth']
 
   - url: https://github.com/lmangani/atproto-cpp
     tags: ['xrpc client']

@@ -4,10 +4,10 @@ repos:
     tags: ['plc mirror']
 
   - url: https://github.com/MasterJ93/ATProtoKit
-    tags: ['xrpc client', 'firehose', 'identity']
+    tags: ['xrpc client', 'identity']
 
   - url: https://github.com/nnabeyang/swift-atproto
-    tags: ['xrpc client', 'identity', 'lexicons']
+    tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'lexicons', 'crypto']
 
   - url: https://github.com/nnabeyang/swift-cbor
     tags: ['parsing']
@@ -43,14 +43,14 @@ repos:
     tags: ['parsing']
 
   - url: https://github.com/joshlacal/Petrel
-    tags: ['xrpc client', 'identity', 'oauth', 'lexicons']
+    tags: ['xrpc client', 'identity', 'firehose', 'jetstream', 'oauth', 'lexicons', 'parsing', 'crypto', 'server', 'spaces', 'moderation']
 
   - url: https://github.com/tijs/ATProtoFoundation
     tags: ['oauth']
 
   - url: https://tangled.org/did:plc:ezer2uh5ki6jvrag5wc5oryk/CoreATProtocol
     description: "A Swift package providing the foundational networking layer for interacting with the AT Protocol"
-    tags: ['xrpc client', 'identity', 'oauth']
+    tags: ['xrpc client', 'identity', 'oauth', 'jetstream']
 
   - url: https://tangled.org/did:plc:ezer2uh5ki6jvrag5wc5oryk/bskyKit
     description: "A Swift SDK for building Bluesky clients on Apple platforms"

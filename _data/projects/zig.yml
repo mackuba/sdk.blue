@@ -1,7 +1,7 @@
 name: Zig
 repos:
   - url: https://tangled.org/did:plc:mkqt76xvfgxuemlwlx6ruc3w/zat
-    tags: ['xrpc client', 'identity', 'firehose', 'parsing', 'crypto']
+    tags: ['xrpc client', 'identity', 'oauth', 'firehose', 'jetstream', 'parsing', 'crypto', 'spaces']
 
   - urls:
       - https://tangled.org/did:plc:mkqt76xvfgxuemlwlx6ruc3w/zlay
@@ -9,7 +9,7 @@ repos:
     tags: ['relay']
 
   - url: https://tangled.org/did:plc:mkqt76xvfgxuemlwlx6ruc3w/jetstream
-    tags: ['firehose']
+    tags: ['jetstream']
 
   - url: https://tangled.org/did:plc:mkqt76xvfgxuemlwlx6ruc3w/zds
     tags: ['pds']

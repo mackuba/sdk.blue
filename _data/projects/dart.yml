@@ -1,4 +1,4 @@
 name: Dart
 repos:
   - url: https://github.com/myConsciousness/atproto.dart
-    tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'parsing']
+    tags: ['xrpc client', 'identity', 'firehose', 'oauth', 'parsing', 'lexicons', 'feeds']
