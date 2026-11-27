@@ -55,3 +55,6 @@ repos:
   - url: https://tangled.org/did:plc:ezer2uh5ki6jvrag5wc5oryk/bskyKit
     description: "A Swift SDK for building Bluesky clients on Apple platforms"
     tags: ['xrpc client']
+
+  - url: https://tangled.org/nnabeyang.tngl.sh/atproto-oauth-tmb
+    tags: ['oauth']
