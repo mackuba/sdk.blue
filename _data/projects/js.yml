@@ -26,10 +26,6 @@ repos:
     - https://github.com/frontpagefyi/frontpage
     tags: ['atproto app']
 
-  - url: https://github.com/streamplace/atproto-oauth-client-react-native
-    description: "atproto OAuth Client for React Native"
-    tags: ['oauth']
-
   - url: https://github.com/verdverm/authr
     tags: ['oauth']
 
