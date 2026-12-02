@@ -102,3 +102,7 @@ repos:
     - https://github.com/teal-fm/teal
     - https://tangled.org/teal.fm/teal
     tags: ['atproto app']
+
+  - url: https://github.com/jcalabro/shrike
+    tags: ['xrpc client', 'identity', 'firehose', 'jetstream', 'oauth', 'indexer', 'parsing', 'crypto', 'lexicons', 'server', 'moderation', 'spaces']
+    license: "MIT / Apache"

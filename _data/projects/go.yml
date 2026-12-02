@@ -80,3 +80,7 @@ repos:
 
   - url: https://github.com/socialdept/tack
     tags: ['moderation', 'firehose']
+
+  - url: https://github.com/jcalabro/atmos
+    tags: ['xrpc client', 'identity', 'oauth', 'firehose', 'jetstream', 'lexicons', 'indexer', 'parsing', 'crypto', 'moderation', 'server', 'spaces']
+    license: "MIT / Apache"
