@@ -5,3 +5,6 @@ repos:
 
   - url: https://github.com/lmangani/atproto-cpp
     tags: ['xrpc client']
+
+  - url: https://github.com/ewanc26/wolfram
+    tags: ['xrpc client', 'identity', 'firehose', 'jetstream', 'oauth', 'lexicons', 'parsing', 'crypto', 'feeds', 'moderation', 'server', 'spaces']
