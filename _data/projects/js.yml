@@ -3,7 +3,7 @@ repos:
   - urls:
     - https://tangled.org/did:plc:ia76kvnndjutgedggx2ibrem/atcute
     - https://github.com/mary-ext/atcute
-    tags: ['xrpc client', 'firehose', 'jetstream', 'identity', 'oauth', 'server', 'lexicons', 'parsing', 'crypto', 'moderation']
+    tags: ['xrpc client', 'firehose', 'jetstream', 'identity', 'oauth', 'server', 'lexicons', 'parsing', 'crypto', 'moderation', 'spaces']
 
   - url: https://github.com/aliceisjustplaying/labeler-starter-kit-bsky
     tags: ['moderation', 'example']
