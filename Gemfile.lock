@@ -7,6 +7,7 @@ GEM
     base64 (0.3.0)
     bcrypt_pbkdf (1.1.2)
     benchmark (0.5.0)
+    bigdecimal (4.1.4)
     colorator (1.1.0)
     concurrent-ruby (1.3.8)
     csv (3.4.0)
@@ -225,7 +226,6 @@ PLATFORMS
   arm-linux-gnueabihf
   arm-linux-musl
   arm64-darwin
-  ruby
   x86-linux
   x86-linux-gnu
   x86-linux-musl
@@ -236,6 +236,7 @@ PLATFORMS
 
 DEPENDENCIES
   base64
+  bigdecimal
   didkit (~> 0.3)
   irb
   jekyll (~> 4.3)
@@ -249,6 +250,7 @@ CHECKSUMS
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt_pbkdf (1.1.2) sha256=c2414c23ce66869b3eb9f643d6a3374d8322dfb5078125c82792304c10b94cf6
   benchmark (0.5.0) sha256=465df122341aedcb81a2a24b4d3bd19b6c67c1530713fd533f3ff034e419236c
+  bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
   bundler (4.1.4) sha256=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f
   colorator (1.1.0) sha256=e2f85daf57af47d740db2a32191d1bdfb0f6503a0dfbc8327d0c9154d5ddfc38
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1

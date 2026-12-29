@@ -12,6 +12,7 @@ group :jekyll_plugins do
 end
 
 gem 'base64'
+gem 'bigdecimal'
 
 group :development do
   gem 'minestrone', '>= 0.0.3'
